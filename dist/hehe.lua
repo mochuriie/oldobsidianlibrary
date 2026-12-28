@@ -19882,7 +19882,8 @@ if IsDungeon then
             },
             ["53"] = {}, -- heavenly raid
             ["45"] = {}, -- kraken raid
-            ["56"] = {
+            ["60"] = {}, 
+			["56"] = {
                 { "BackTeleporter" }, { "Teleporter", AutoTouch = true }, { "BossDoorTrigger" }, { "MinibossExit" }
             },
             ["22"] = {} -- fallen throne
@@ -40111,6 +40112,7 @@ if IsDungeon then
             },
             ["53"] = {}, -- heavenly raid
             ["45"] = {}, -- kraken raid
+			["60"] = {},
             ["56"] = {
                 { "BackTeleporter" }, { "Teleporter", AutoTouch = true }, { "BossDoorTrigger" }, { "MinibossExit" }
             },
