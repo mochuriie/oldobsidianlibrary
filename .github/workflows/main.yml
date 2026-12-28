@@ -17,7 +17,7 @@ jobs:
       - name: Merge files
         run: |
           mkdir -p dist
-          cat c oldlibrary p t util > dist/aaa.lua
+          cat oldlibrary t c p util > dist/aaa.lua
 
       - name: Commit merged file
         run: |
