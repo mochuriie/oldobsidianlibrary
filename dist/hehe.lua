@@ -17513,10 +17513,10 @@ end)()
             task.spawn(function()
                 local Success, Result = pcall(function()
                     local ShieldDungeons = {
-                        16, 21, 38, 44, 52
+                        16, 21, 38, 44, 52, 60
                     }
                     local ShieldNames = {
-                        "IceWall", "IgnisShield", "ZeroShield", "ShieldEgg", "EggShield"
+                        "IceWall", "IgnisShield", "ZeroShield", "ShieldEgg", "EggShield", "IceShield"
                     }
                     if table.find(ShieldDungeons, ISV.MissionId) or SV.PartyRaidID == 14 then
                         while SV.Autofarm and generation==SV.AutofarmGeneration and not ScriptUnloaded and not KillSwitch do
@@ -19883,6 +19883,7 @@ if IsDungeon then
             ["53"] = {}, -- heavenly raid
             ["45"] = {}, -- kraken raid
             ["60"] = {}, 
+			["17"] = {},
 			["56"] = {
                 { "BackTeleporter" }, { "Teleporter", AutoTouch = true }, { "BossDoorTrigger" }, { "MinibossExit" }
             },
@@ -37743,10 +37744,10 @@ end)()
             task.spawn(function()
                 local Success, Result = pcall(function()
                     local ShieldDungeons = {
-                        16, 21, 38, 44, 52
+                        16, 21, 38, 44, 52, 60
                     }
                     local ShieldNames = {
-                        "IceWall", "IgnisShield", "ZeroShield", "ShieldEgg", "EggShield"
+                        "IceWall", "IgnisShield", "ZeroShield", "ShieldEgg", "EggShield", "IceShield"
                     }
                     if table.find(ShieldDungeons, ISV.MissionId) or SV.PartyRaidID == 14 then
                         while SV.Autofarm and generation==SV.AutofarmGeneration and not ScriptUnloaded and not KillSwitch do
@@ -40113,6 +40114,7 @@ if IsDungeon then
             ["53"] = {}, -- heavenly raid
             ["45"] = {}, -- kraken raid
 			["60"] = {},
+			["17"] = {},
             ["56"] = {
                 { "BackTeleporter" }, { "Teleporter", AutoTouch = true }, { "BossDoorTrigger" }, { "MinibossExit" }
             },
