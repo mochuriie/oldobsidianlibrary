@@ -17,7 +17,7 @@ jobs:
       - name: Merge files
         run: |
           mkdir -p dist
-          cat *.txt > dist/bundle.txt
+          cat c oldlibrary p t util > dist/aaa.lua
 
       - name: Commit merged file
         run: |
