@@ -23,6 +23,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@github.com"
-          git add dist/bundle.txt
+          git add dist/aaa.lua
           git commit -m "Update merged bundle" || exit 0
           git push
