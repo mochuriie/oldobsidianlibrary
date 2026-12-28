@@ -599,6 +599,7 @@ local Locations = {
         ["18567068844"] = 44, -- vane arena
         ["5862277651"] = 22, -- fallen anrea
         ["4526768588"] = 17 -- klaus arena
+		["123014069037413"] = 57 -- winterfall dragon
     },
     Towers = {
         ["5703353651"] = 21, -- tower 1
