@@ -12481,7 +12481,7 @@ local Locations = {
         ["18567068844"] = 44, -- vane arena
         ["5862277651"] = 22, -- fallen anrea
         ["4526768588"] = 17, -- klaus arena
-		["123014069037413"] = 60, -- klaus arena
+		["123014069037413"] = 60 -- klaus arena
     },
     Towers = {
         ["5703353651"] = 21, -- tower 1
@@ -32709,7 +32709,8 @@ local Locations = {
         ["75540798045662"] = 45, -- kraken arena
         ["18567068844"] = 44, -- vane arena
         ["5862277651"] = 22, -- fallen anrea
-        ["4526768588"] = 17 -- klaus arena
+        ["4526768588"] = 17, -- klaus arena
+["123014069037413"] = 60 -- klaus arena
     },
     Towers = {
         ["5703353651"] = 21, -- tower 1
